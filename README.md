@@ -44,6 +44,13 @@ I'm a **physicist and licensed teacher who builds AI and automation systems**. I
   <a href="https://github.com/gabrieldanho9988-sys/Gy25-Physics-Math-AI-Labs"><img src="assets/cards/gy25-labs.svg" width="49%" alt="Gy25 physics and math AI labs"></a>
 </p>
 
+▶️ **Try the labs live:**
+- 🧊 **[Resistors & Ohm's Law: interactive 3D lab](https://gabrieldanho9988-sys.github.io/Physics-Labs-Upper-Secondary/resistors-ohms-law-3d/)**: a lab from my Örebro University collaboration with Prof. Emeritus Dag Stranneby, rebuilt so every figure is a 3D model you can rotate, with moving dots showing the current
+- 🤖 **Physics × math × AI labs for upper secondary school (Physics 1, Gy25):** students measure, build a model and let the computer fit it
+  - [ML lab 1: How accurate is π?](https://colab.research.google.com/github/gabrieldanho9988-sys/Physics-Labs-Upper-Secondary/blob/main/ML-labb-1_Hur-exakt-ar-pi/ML-labb-1_Hur-exakt-ar-pi.ipynb): loss function, least squares and measurement uncertainty
+  - [ML lab 3: Gravity, spring force and parameter estimation](https://colab.research.google.com/github/gabrieldanho9988-sys/Physics-Labs-Upper-Secondary/blob/main/ML-labb-3_Tyngdkraft-och-fjaderkraft/ML-labb-3_Tyngdkraft-och-fjaderkraft.ipynb): estimating *g* and *k*, mean squared error, training vs. test data
+- ⚡ **[T-Bot demo: Work done by forces](https://gabrieldanho9988-sys.github.io/tbot-modelling-and-control/)**: an animated demo from my control-theory lab on energy and work (*W = F·s·cos θ*), comparing a conservative force (gravity) with a non-conservative force (friction)
+
 ## 🛠️ Toolbox
 
 **AI & data**<br>
