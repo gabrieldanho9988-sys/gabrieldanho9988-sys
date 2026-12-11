@@ -12,6 +12,7 @@ I'm a **physicist and licensed teacher who builds AI and automation systems**. I
 - 🎓 **M.Sc. AI & Automation**, University West: top grade (A) in Multi-Agent Systems and in Mechatronics for Automation
 - 🔬 **B.Sc. Physics** · **Master of Education**, Linköping University
 - 🧑‍🏫 Licensed upper-secondary teacher in physics, mathematics and AI, with six years in the classroom
+- 🧊 **New:** physics × machine-learning labs in interactive 3D: [from π to self-driving cars](https://gabrieldanho9988-sys.github.io/Physics-Labs-Upper-Secondary/ml-labb-1-pi-3d/?lang=en) and [from springs and free fall to healthcare AI](https://gabrieldanho9988-sys.github.io/Physics-Labs-Upper-Secondary/ml-labb-3-tyngdkraft-fjaderkraft-3d/?lang=en)
 - 🔭 Currently exploring agentic AI for manufacturing, LLMs on edge devices and physics-informed neural networks
 - 🌍 Swedish · English · Arabic · Aramaic
 
@@ -39,16 +40,21 @@ I'm a **physicist and licensed teacher who builds AI and automation systems**. I
 
 ## 🎓 AI in Education
 
+**Physics × machine learning × real-world AI, in interactive 3D.** In my ML labs, upper-secondary students measure something simple, fit a model to their own data and learn the core ideas of machine learning along the way. Each lab ends in an interactive 3D summary: every result from the notebook becomes a 3D model you can rotate, and the same idea is followed out into the world, to self-driving cars and to healthcare. Click a banner to open it.
+
+<p><a href="https://gabrieldanho9988-sys.github.io/Physics-Labs-Upper-Secondary/ml-labb-1-pi-3d/?lang=en"><img src="assets/showcase/ml-lab-1-pi-to-self-driving-cars.png" width="100%" alt="ML lab 1 in interactive 3D, from π to self-driving cars. Step 1, physics: eight objects roll exactly one turn, so the circumference is three diameters and a bit. Step 2, machine learning: a loss bowl and gradient descent; k = 3.145 ± 0.007, with π inside the uncertainty. Step 3, self-driving cars: wheel odometry, where using k instead of π makes a car drift 1.2 m per km."></a></p>
+
+<p><a href="https://gabrieldanho9988-sys.github.io/Physics-Labs-Upper-Secondary/ml-labb-3-tyngdkraft-fjaderkraft-3d/?lang=en"><img src="assets/showcase/ml-lab-3-springs-to-healthcare-ai.png" width="100%" alt="ML lab 3 in interactive 3D, from springs and free fall to healthcare AI. Step 1, physics: a motion sensor measures free fall (g = 9.81 m/s²) and an oscillating spring. Step 2, AI equation discovery: an algorithm finds a ≈ −93.5x − 0.28v and 62 g that nobody weighed. Step 3, healthcare: ultrasound measures tissue stiffness and watches detect falls."></a></p>
+
 <p>
-  <a href="https://github.com/gabrieldanho9988-sys/Physics-Labs-Upper-Secondary"><img src="assets/cards/physics-labs.svg" width="49%" alt="Physics labs with machine learning"></a>
+  <a href="https://github.com/gabrieldanho9988-sys/Physics-Labs-Upper-Secondary"><img src="assets/cards/physics-labs.svg" width="49%" alt="Physics labs with machine learning and interactive 3D summaries"></a>
   <a href="https://github.com/gabrieldanho9988-sys/Gy25-Physics-Math-AI-Labs"><img src="assets/cards/gy25-labs.svg" width="49%" alt="Gy25 physics and math AI labs"></a>
 </p>
 
 ▶️ **Try the labs live:**
+- 🧊 **[ML lab 1 in 3D: from π to self-driving cars](https://gabrieldanho9988-sys.github.io/Physics-Labs-Upper-Secondary/ml-labb-1-pi-3d/?lang=en)**: loss function, least squares, gradient descent and measurement uncertainty, then wheel odometry, where a self-driving car counts wheel turns and calibrates its wheel circumference with the same least-squares formula · [notebook in Colab](https://colab.research.google.com/github/gabrieldanho9988-sys/Physics-Labs-Upper-Secondary/blob/main/ML-labb-1_Hur-exakt-ar-pi/ML-labb-1_Hur-exakt-ar-pi.ipynb)
+- 🧊 **[ML lab 3 in 3D: from springs and free fall to healthcare AI](https://gabrieldanho9988-sys.github.io/Physics-Labs-Upper-Secondary/ml-labb-3-tyngdkraft-fjaderkraft-3d/?lang=en)**: *g* measured three ways, the spring constant with training and test data, and an equation-discovery algorithm (SINDy) that finds the spring's law from the position data alone; then ultrasound elastography and fall detection · [notebook in Colab](https://colab.research.google.com/github/gabrieldanho9988-sys/Physics-Labs-Upper-Secondary/blob/main/ML-labb-3_Tyngdkraft-och-fjaderkraft/ML-labb-3_Tyngdkraft-och-fjaderkraft.ipynb)
 - 🧊 **[Resistors & Ohm's Law: interactive 3D lab](https://gabrieldanho9988-sys.github.io/Physics-Labs-Upper-Secondary/resistors-ohms-law-3d/)**: a lab from my Örebro University collaboration with Prof. Emeritus Dag Stranneby, rebuilt so every figure is a 3D model you can rotate, with moving dots showing the current
-- 🤖 **Physics × math × AI labs for upper secondary school (Physics 1, Gy25):** students measure, build a model and let the computer fit it
-  - [ML lab 1: How accurate is π?](https://colab.research.google.com/github/gabrieldanho9988-sys/Physics-Labs-Upper-Secondary/blob/main/ML-labb-1_Hur-exakt-ar-pi/ML-labb-1_Hur-exakt-ar-pi.ipynb): loss function, least squares and measurement uncertainty
-  - [ML lab 3: Gravity, spring force and parameter estimation](https://colab.research.google.com/github/gabrieldanho9988-sys/Physics-Labs-Upper-Secondary/blob/main/ML-labb-3_Tyngdkraft-och-fjaderkraft/ML-labb-3_Tyngdkraft-och-fjaderkraft.ipynb): estimating *g* and *k*, mean squared error, training vs. test data
 - ⚡ **[T-Bot demo: Work done by forces](https://gabrieldanho9988-sys.github.io/tbot-modelling-and-control/)**: an animated demo from my control-theory lab on energy and work (*W = F·s·cos θ*), comparing a conservative force (gravity) with a non-conservative force (friction)
 
 ## 🛠️ Toolbox
