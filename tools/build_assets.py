@@ -135,8 +135,8 @@ def banner():
     wave = " ".join(f"{'M' if i == 0 else 'L'}{730 + i*3:.1f},{170 - 34*math.sin(i*3/22):.1f}" for i in range(0, 61))
     layers = [(960, [118, 170, 222]), (1045, [96, 142, 198, 244]), (1130, [146, 196])]
     gear_c = (1205, 170)
-    o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Gabriel Danho — AI and Automation Engineer">',
-         '<title>Gabriel Danho — AI &amp; Automation Engineer</title>',
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Gabriel Danho — AI and Automation Engineer, STEM Educator">',
+         '<title>Gabriel Danho — AI &amp; Automation Engineer · STEM Educator</title>',
          '<defs>',
          '<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#091322"/><stop offset="0.55" stop-color="#10223d"/><stop offset="1" stop-color="#0b3243"/></linearGradient>',
          '<radialGradient id="glow" cx="0.78" cy="0.5" r="0.45"><stop offset="0" stop-color="#2a74b8" stop-opacity="0.35"/><stop offset="1" stop-color="#2a74b8" stop-opacity="0"/></radialGradient>',
@@ -151,11 +151,12 @@ def banner():
          f'<rect y="{H-6}" width="{W}" height="6" fill="url(#bar)"/>',
          '</g>',
          # text
-         f'<text x="72" y="96" font-family="{MONO}" font-size="17" letter-spacing="3" fill="#7cc4ff">HELLO, I’M</text>',
-         f'<text x="70" y="166" font-family="{FONT}" font-size="66" font-weight="800" fill="#ffffff" letter-spacing="-1">Gabriel Danho</text>',
-         f'<text x="72" y="214" font-family="{FONT}" font-size="31" font-weight="600" fill="#8fd3ff">AI &amp; Automation Engineer</text>',
-         f'<text x="72" y="252" font-family="{FONT}" font-size="18" fill="#b4c4d8">B.Sc. Physics · Master of Education, Linköping University</text>',
-         f'<text x="72" y="280" font-family="{FONT}" font-size="18" fill="#b4c4d8">M.Sc. AI &amp; Automation, University West (ongoing)</text>',
+         f'<text x="72" y="80" font-family="{MONO}" font-size="17" letter-spacing="3" fill="#7cc4ff">HELLO, I’M</text>',
+         f'<text x="70" y="147" font-family="{FONT}" font-size="66" font-weight="800" fill="#ffffff" letter-spacing="-1">Gabriel Danho</text>',
+         f'<text x="72" y="193" font-family="{FONT}" font-size="31" font-weight="600" fill="#8fd3ff">AI &amp; Automation Engineer</text>',
+         f'<text x="72" y="228" font-family="{FONT}" font-size="25" font-weight="600" fill="#5eead4">STEM Educator</text>',
+         f'<text x="72" y="262" font-family="{FONT}" font-size="18" fill="#b4c4d8">B.Sc. Physics · Master of Education, Linköping University</text>',
+         f'<text x="72" y="288" font-family="{FONT}" font-size="18" fill="#b4c4d8">M.Sc. AI &amp; Automation, University West (ongoing)</text>',
          # physics wave (flowing)
          f'<path d="{wave}" fill="none" stroke="#7cc4ff" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 7">',
          '<animate attributeName="stroke-dashoffset" from="0" to="-34" dur="1.6s" repeatCount="indefinite"/></path>']

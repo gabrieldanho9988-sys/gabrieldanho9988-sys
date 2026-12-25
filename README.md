@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Gabriel Danho — AI & Automation Engineer · B.Sc. Physics · Master of Education (Linköping University) · M.Sc. AI & Automation (ongoing)">
+<img src="assets/header.svg" width="100%" alt="Gabriel Danho — AI & Automation Engineer · STEM Educator · B.Sc. Physics · Master of Education (Linköping University) · M.Sc. AI & Automation (ongoing)">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gabriel-danho-2a1a9112a"><img src="https://img.shields.io/badge/LinkedIn-Gabriel%20Danho-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
